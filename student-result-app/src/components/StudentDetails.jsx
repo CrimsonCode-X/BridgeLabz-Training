@@ -1,0 +1,2 @@
+import React from "react";
+export default function StudentDetails({student,onBack,onEdit}) { if(!student)return null;return <section className="panel details"><h2>Student Result Details</h2><dl><dt>Name</dt><dd>{student.name}</dd><dt>Section</dt><dd>{student.section}</dd><dt>Marks</dt><dd>{student.marks} / 100</dd><dt>Grade</dt><dd>{student.grade}</dd><dt>Student ID</dt><dd>{student.id}</dd></dl><button onClick={onBack}>Back to List</button> <button className="primary" onClick={()=>onEdit(student)}>Edit</button></section>; }
