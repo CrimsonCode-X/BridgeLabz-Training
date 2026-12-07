@@ -1,1 +1,2 @@
+// keyup filters course cards live and updates the matched count; Clear restores the complete list.
 $(function(){function filter(){let q=$("#search").val().toLowerCase(),n=0;$(".course").each(function(){let ok=$(this).data("name").toLowerCase().includes(q);$(this).toggle(ok);$(this).find(".course-name").css("background",ok&&q?"#fff3a3":"");if(ok)n++;});$("#count").text(n+" courses found");}$("#search").on("keyup",filter);$("#clear").click(()=>{$("#search").val("");filter();});filter();});
