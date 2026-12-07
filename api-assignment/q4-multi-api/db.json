@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Asha"
+    },
+    {
+      "id": 2,
+      "name": "Ravi"
+    },
+    {
+      "id": 3,
+      "name": "Meera"
+    },
+    {
+      "id": 4,
+      "name": "Kabir"
+    },
+    {
+      "id": 5,
+      "name": "Isha"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "total": 40
+    },
+    {
+      "id": 2,
+      "total": 65
+    },
+    {
+      "id": 3,
+      "total": 80
+    },
+    {
+      "id": 4,
+      "total": 25
+    },
+    {
+      "id": 5,
+      "total": 99
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop"
+    },
+    {
+      "id": 2,
+      "name": "Phone"
+    },
+    {
+      "id": 3,
+      "name": "Tablet"
+    },
+    {
+      "id": 4,
+      "name": "Camera"
+    },
+    {
+      "id": 5,
+      "name": "Watch"
+    }
+  ]
+}
