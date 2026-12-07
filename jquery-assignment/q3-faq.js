@@ -1,1 +1,2 @@
+// Traverse from each question to its answer; focus/blur styles the related question container.
 $(function(){$(".question").click(function(){$(this).next(".answer").slideToggle();}).hover(function(){$(this).css("color","blue");},function(){$(this).css("color","");}).dblclick(()=>$(".answer").slideUp());$(".answer input").focus(function(){$(this).closest(".faq-item").find(".question").css("background","#ffe8a3");}).blur(function(){$(this).closest(".faq-item").find(".question").css("background","");});});
