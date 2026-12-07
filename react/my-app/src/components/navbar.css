@@ -1,0 +1,10 @@
+.nav{
+    border: 1px solid black;
+    background-color: red;
+    justify-content: space-around;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
