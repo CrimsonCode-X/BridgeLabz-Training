@@ -1,0 +1,1 @@
+$(function(){let h=new Date().getHours();$("#greeting").text(h<12?"Good morning":h<17?"Good afternoon":"Good evening");$("#change").click(()=>$("#greeting").text("Keep learning and growing!"));$("#toggle").click(()=>$("#welcome").toggle());$("#greeting").click(()=>alert("Welcome!"));});
