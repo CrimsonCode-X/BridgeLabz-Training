@@ -1,1 +1,2 @@
+// jQuery effects control visibility; a timed index rotates the promotional banners every five seconds.
 $(function(){let i=0,$b=$(".banner");$("#hide").click(()=>$("#banner1").hide());$("#show").click(()=>$b.show());$("#up").click(()=>$b.slideUp());$("#down").click(()=>$b.slideDown());$("#out").click(()=>$b.fadeOut());$("#in").click(()=>$b.fadeIn());function rotate(){$b.hide().eq(i).fadeIn();i=(i+1)%$b.length;}rotate();setInterval(rotate,5000);});
