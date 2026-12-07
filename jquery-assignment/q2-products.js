@@ -1,1 +1,2 @@
+// Delegate product interactions to click/hover handlers and use data attributes for stock/discount states.
 $(function(){$(".product").click(function(){$(".product").removeClass("highlight");$(this).addClass("highlight");if($(this).data("stock")===0)alert("Out of stock");});$(".product").hover(function(){$(this).find(".details").slideDown();},function(){$(this).find(".details").slideUp();});$(".favorite").click(function(e){e.stopPropagation();$(this).toggleClass("selected");});$('[data-discount="true"]').addClass("discounted");});
